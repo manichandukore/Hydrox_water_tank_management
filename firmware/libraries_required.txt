@@ -1,0 +1,16 @@
+# HydroX – Required Arduino Libraries
+# Install via Arduino IDE Library Manager or .zip
+
+FirebaseESP32          https://github.com/mobizt/Firebase-ESP32
+DallasTemperature      1.9.1+
+OneWire                2.3.7+
+ArduinoJson            6.21+
+PubSubClient           2.8.0
+ESP32                  Board: "esp32" by Espressif (Boards Manager)
+
+# Board Settings (Arduino IDE)
+Board:       ESP32 Dev Module
+Upload Speed: 921600
+CPU Freq:    240 MHz
+Flash Size:  4MB
+Partition:   Default 4MB with SPIFFS

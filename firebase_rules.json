@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "hydrox": {
+      ".read":  true,
+      ".write": "auth != null",
+      "commands": {
+        ".write": "auth != null"
+      },
+      "history": {
+        ".indexOn": ["timestamp"]
+      }
+    }
+  }
+}
